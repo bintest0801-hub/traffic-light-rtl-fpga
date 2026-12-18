@@ -1,0 +1,142 @@
+<?xml version="1.0"?>
+<POWERDATA author="Vivado Power Analysis" dataVersion="2016.2" design="Xilinx Design" date="Mon Nov 16 08:44:15 2026">
+	<ENVIRONMENT>
+		<DEVICE part="xc7a35ti" grade="industrial" package="csg324" speed="-1L" process="typical" vid="No">
+		</DEVICE>
+		<VOLTAGESOURCES>
+			<SOURCE name="Vcco33" voltage="3.300000" icc="0.001455" iccq="0.001000" power="0.008102">
+			</SOURCE>
+			<SOURCE name="Vccbram" voltage="0.950000" icc="0.000000" iccq="0.000100" power="0.000095">
+			</SOURCE>
+			<SOURCE name="Vccint" voltage="0.950000" icc="0.001511" iccq="0.005910" power="0.007050">
+			</SOURCE>
+			<SOURCE name="Vccaux" voltage="1.800000" icc="0.000188" iccq="0.011353" power="0.020775">
+			</SOURCE>
+			<SOURCE name="Vccadc" voltage="1.800000" icc="0.000000" iccq="0.018000" power="0.032400">
+			</SOURCE>
+		</VOLTAGESOURCES>
+		<THERMAL>
+			<AMBIENT value="25.000000">
+			</AMBIENT>
+			<AIRFLOW value="250.000000">
+			</AIRFLOW>
+			<HEATSINK value="medium (Medium Profile)">
+			</HEATSINK>
+			<BOARDSELECTION value="medium (10&quot;x10&quot;)">
+			</BOARDSELECTION>
+			<BOARDLAYERS value="12to15 (12 to 15 Layers)">
+			</BOARDLAYERS>
+			<TSA value="4.600000">
+			</TSA>
+			<TJB value="6.800000">
+			</TJB>
+			<BOARDTEMP value="25.0 (C)">
+			</BOARDTEMP>
+			<JUNCTION value="25.3 (C)">
+			</JUNCTION>
+		</THERMAL>
+	</ENVIRONMENT>
+	<BLOCKDETAILS>
+		<BYTYPE>
+			<BLOCKTYPE name="Clocks">
+				<CLOCK name="clk" freq="100.000001" belFanout="1" sliceFanout="1" leafs="0.000000" hrows="0.000000" power="0.000000">
+				</CLOCK>
+				<CLOCK name="clk_IBUF" freq="100.000001" belFanout="1" sliceFanout="1" leafs="0.000000" hrows="0.000000" power="0.000060" bufType="I/O">
+				</CLOCK>
+				<CLOCK name="clk_IBUF_BUFG" freq="100.000001" belFanout="34" sliceFanout="15" leafs="3.000000" hrows="1.000000" power="0.000756" bufType="BUFG">
+				</CLOCK>
+			</BLOCKTYPE>
+			<BLOCKTYPE name="LOGIC">
+				<LOGIC clock="Unclocked_or_HFN_instance" clockFreq="100.000001" clockFreq2="100.000001" toggleRate="18.718755" toggleRate2="17.973797" totalRate="505.008783" name="clk" hierName="traffic_light_top/cu" writeRate="0.000000" enableRate="0.000000" fanout="2.350000" ru="9.080088" fanout2="2.500000" totalFanout="47.000000" fanoutRate="380.245079" numNets="35" extNets="20" luts="30" logicCap="15598900" signalCap="16411.000000" power="0.000114" sp="0.000119">
+				</LOGIC>
+				<LOGIC clock="clk_IBUF_BUFG" clockFreq="100.000001" clockFreq2="100.000001" toggleRate="15.360581" toggleRate2="23.040872" totalRate="92.163488" name="clk" hierName="traffic_light_top/cu" writeRate="0.000000" enableRate="1.000000" fanout="15.166667" ru="15.797836" fanout2="14.250000" totalFanout="91.000000" fanoutRate="714.612852" numNets="6" extNets="6" ffs="6" logicCap="180000" signalCap="6809.000000" power="0.000002" sp="0.000049">
+				</LOGIC>
+				<LOGIC clock="Unclocked_or_HFN_instance" clockFreq="100.000001" clockFreq2="100.000001" toggleRate="28.407696" toggleRate2="19.347816" totalRate="61.436899" name="clk" hierName="traffic_light_top/dp_n" writeRate="0.000000" enableRate="0.000000" fanout="1.500000" ru="4.484729" fanout2="1.500000" totalFanout="6.000000" fanoutRate="41.072512" numNets="7" extNets="4" luts="5" logicCap="3097700" signalCap="602.000000" power="0.000026" sp="0.000005">
+				</LOGIC>
+				<LOGIC clock="clk_IBUF_BUFG" clockFreq="100.000001" clockFreq2="100.000001" toggleRate="8.651433" toggleRate2="15.108411" totalRate="60.560032" name="clk" hierName="traffic_light_top/dp_n" writeRate="0.000000" enableRate="0.677338" fanout="4.000000" ru="10.413927" fanout2="5.000000" totalFanout="28.000000" fanoutRate="170.159689" numNets="7" extNets="7" ffs="7" logicCap="225000" signalCap="2395.000000" power="0.000001" sp="0.000010">
+				</LOGIC>
+				<LOGIC clock="Unclocked_or_HFN_instance" clockFreq="100.000001" clockFreq2="100.000001" toggleRate="16.462574" toggleRate2="11.348379" totalRate="83.599341" name="clk" hierName="traffic_light_top/dp_s" writeRate="0.000000" enableRate="0.000000" fanout="8.200000" ru="7.488882" fanout2="1.750000" totalFanout="41.000000" fanoutRate="34.740296" numNets="8" extNets="5" luts="7" logicCap="2940400" signalCap="2527.000000" power="0.000022" sp="0.000003">
+				</LOGIC>
+				<LOGIC clock="clk_IBUF_BUFG" clockFreq="100.000001" clockFreq2="100.000001" toggleRate="12.726250" toggleRate2="13.880806" totalRate="152.714996" name="clk" hierName="traffic_light_top/dp_s" writeRate="0.000000" enableRate="0.811749" fanout="3.416667" ru="9.890046" fanout2="3.636364" totalFanout="41.000000" fanoutRate="277.813261" numNets="12" extNets="12" ffs="12" logicCap="540000" signalCap="3714.000000" power="0.000003" sp="0.000023">
+				</LOGIC>
+				<LOGIC clock="Unclocked_or_HFN_instance" clockFreq="100.000001" clockFreq2="100.000001" toggleRate="15.599310" toggleRate2="12.770221" totalRate="70.802124" name="clk" hierName="traffic_light_top/dp_t" writeRate="0.000000" enableRate="0.000000" fanout="1.000000" ru="0.008491" fanout2="0.000000" totalFanout="3.000000" fanoutRate="0.033305" numNets="10" extNets="3" luts="8" logicCap="4633400" signalCap="393.000000" power="0.000025" sp="0.000000">
+				</LOGIC>
+				<LOGIC clock="clk_IBUF_BUFG" clockFreq="100.000001" clockFreq2="100.000001" toggleRate="11.805097" toggleRate2="17.707645" totalRate="106.245871" name="clk" hierName="traffic_light_top/dp_t" writeRate="0.000000" enableRate="1.000000" fanout="4.666667" ru="10.949755" fanout2="5.500000" totalFanout="42.000000" fanoutRate="319.154320" numNets="9" extNets="9" ffs="9" logicCap="270000" signalCap="3478.000000" power="0.000002" sp="0.000024">
+				</LOGIC>
+			</BLOCKTYPE>
+			<BLOCKTYPE name="IO">
+				<MODULE name="A_green" count="1">
+					<GROUPSUMMARY>
+						<IO name="A_green" clock="clk" clockFreq="100.000001" ioStandard="LVCMOS33_12_SLOW" bidis="0" inputs="0" outputs="1" signalRate="22.935677" toggleRate="22.935677" outputEnableRate="1.000000" outputLoad="0.000000" dataRate="SDR" serdes="No" ioDelay="No" ibufLowPower="No" inTerm="NONE" outTerm="RDRV_NONE_NONE" numHR="1" ibufDisable="0.000000" dcitermDisable="0.000000" vccInt="0.000000" vccAux="0.000088" vcco="0.001249" vccoCurrent="0.000378" extTerm="FP_VTT_50">
+						</IO>
+					</GROUPSUMMARY>
+				</MODULE>
+				<MODULE name="A_red" count="1">
+					<GROUPSUMMARY>
+						<IO name="A_red" clock="clk" clockFreq="100.000001" ioStandard="LVCMOS33_12_SLOW" bidis="0" inputs="0" outputs="1" signalRate="0.000000" toggleRate="0.000000" outputEnableRate="1.000000" outputLoad="0.000000" dataRate="SDR" serdes="No" ioDelay="No" ibufLowPower="No" inTerm="NONE" outTerm="RDRV_NONE_NONE" numHR="1" ibufDisable="0.000000" dcitermDisable="0.000000" vccInt="0.000000" vccAux="0.000000" vcco="0.000000" vccoCurrent="0.000000" extTerm="FP_VTT_50">
+						</IO>
+					</GROUPSUMMARY>
+				</MODULE>
+				<MODULE name="A_yellow" count="1">
+					<GROUPSUMMARY>
+						<IO name="A_yellow" clock="clk" clockFreq="100.000001" ioStandard="LVCMOS33_12_SLOW" bidis="0" inputs="0" outputs="1" signalRate="21.159565" toggleRate="21.159565" outputEnableRate="1.000000" outputLoad="0.000000" dataRate="SDR" serdes="No" ioDelay="No" ibufLowPower="No" inTerm="NONE" outTerm="RDRV_NONE_NONE" numHR="1" ibufDisable="0.000000" dcitermDisable="0.000000" vccInt="0.000000" vccAux="0.000081" vcco="0.001152" vccoCurrent="0.000349" extTerm="FP_VTT_50">
+						</IO>
+					</GROUPSUMMARY>
+				</MODULE>
+				<MODULE name="B_green" count="1">
+					<GROUPSUMMARY>
+						<IO name="B_green" clock="clk" clockFreq="100.000001" ioStandard="LVCMOS33_12_SLOW" bidis="0" inputs="0" outputs="1" signalRate="0.000000" toggleRate="0.000000" outputEnableRate="1.000000" outputLoad="0.000000" dataRate="SDR" serdes="No" ioDelay="No" ibufLowPower="No" inTerm="NONE" outTerm="RDRV_NONE_NONE" numHR="1" ibufDisable="0.000000" dcitermDisable="0.000000" vccInt="0.000000" vccAux="0.000000" vcco="0.000000" vccoCurrent="0.000000" extTerm="FP_VTT_50">
+						</IO>
+					</GROUPSUMMARY>
+				</MODULE>
+				<MODULE name="B_red" count="1">
+					<GROUPSUMMARY>
+						<IO name="B_red" clock="clk" clockFreq="100.000001" ioStandard="LVCMOS33_12_SLOW" bidis="0" inputs="0" outputs="1" signalRate="22.935677" toggleRate="22.935677" outputEnableRate="1.000000" outputLoad="0.000000" dataRate="SDR" serdes="No" ioDelay="No" ibufLowPower="No" inTerm="NONE" outTerm="RDRV_NONE_NONE" numHR="1" ibufDisable="0.000000" dcitermDisable="0.000000" vccInt="0.000000" vccAux="0.000088" vcco="0.001249" vccoCurrent="0.000378" extTerm="FP_VTT_50">
+						</IO>
+					</GROUPSUMMARY>
+				</MODULE>
+				<MODULE name="B_yellow" count="1">
+					<GROUPSUMMARY>
+						<IO name="B_yellow" clock="clk" clockFreq="100.000001" ioStandard="LVCMOS33_12_SLOW" bidis="0" inputs="0" outputs="1" signalRate="21.159565" toggleRate="21.159565" outputEnableRate="1.000000" outputLoad="0.000000" dataRate="SDR" serdes="No" ioDelay="No" ibufLowPower="No" inTerm="NONE" outTerm="RDRV_NONE_NONE" numHR="1" ibufDisable="0.000000" dcitermDisable="0.000000" vccInt="0.000000" vccAux="0.000081" vcco="0.001152" vccoCurrent="0.000349" extTerm="FP_VTT_50">
+						</IO>
+					</GROUPSUMMARY>
+				</MODULE>
+				<MODULE name="clk" count="1">
+					<GROUPSUMMARY>
+						<IO name="clk" clock="clk" clockFreq="100.000001" ioStandard="LVCMOS33" bidis="0" inputs="1" outputs="0" signalRate="200.000000" toggleRate="200.000000" dataRate="Clock" serdes="No" ioDelay="No" ibufLowPower="No" inTerm="RTT_NONE" outTerm="NONE" numHR="1" ibufDisable="0.000000" dcitermDisable="0.000000" vccInt="0.000061" vccAux="0.000000" vcco="0.000000" vccoCurrent="0.000000" extTerm="NONE">
+						</IO>
+					</GROUPSUMMARY>
+				</MODULE>
+				<MODULE name="hour&lt;0:4&gt;" count="5">
+					<GROUPSUMMARY>
+						<IO name="hour&lt;0:4&gt;" clock="clk" clockFreq="100.000001" ioStandard="LVCMOS33" bidis="0" inputs="5" outputs="0" signalRate="12.500000" toggleRate="12.500000" dataRate="SDR" serdes="No" ioDelay="No" ibufLowPower="No" inTerm="RTT_NONE" outTerm="NONE" numHR="5" ibufDisable="0.000000" dcitermDisable="0.000000" vccInt="0.000019" vccAux="0.000000" vcco="0.000000" vccoCurrent="0.000000" extTerm="NONE">
+						</IO>
+					</GROUPSUMMARY>
+				</MODULE>
+				<MODULE name="rst_n" count="1">
+					<GROUPSUMMARY>
+						<IO name="rst_n" clock="clk" clockFreq="100.000001" ioStandard="LVCMOS33" bidis="0" inputs="1" outputs="0" signalRate="0.000000" toggleRate="0.000000" dataRate="SDR" serdes="No" ioDelay="No" ibufLowPower="No" inTerm="RTT_NONE" outTerm="NONE" numHR="1" ibufDisable="0.000000" dcitermDisable="0.000000" vccInt="0.000000" vccAux="0.000000" vcco="0.000000" vccoCurrent="0.000000" extTerm="NONE">
+						</IO>
+					</GROUPSUMMARY>
+				</MODULE>
+				<MODULE name="sensor_A" count="1">
+					<GROUPSUMMARY>
+						<IO name="sensor_A" clock="clk" clockFreq="100.000001" ioStandard="LVCMOS33" bidis="0" inputs="1" outputs="0" signalRate="12.500000" toggleRate="12.500000" dataRate="SDR" serdes="No" ioDelay="No" ibufLowPower="No" inTerm="RTT_NONE" outTerm="NONE" numHR="1" ibufDisable="0.000000" dcitermDisable="0.000000" vccInt="0.000004" vccAux="0.000000" vcco="0.000000" vccoCurrent="0.000000" extTerm="NONE">
+						</IO>
+					</GROUPSUMMARY>
+				</MODULE>
+				<MODULE name="sensor_B" count="1">
+					<GROUPSUMMARY>
+						<IO name="sensor_B" clock="clk" clockFreq="100.000001" ioStandard="LVCMOS33" bidis="0" inputs="1" outputs="0" signalRate="12.500000" toggleRate="12.500000" dataRate="SDR" serdes="No" ioDelay="No" ibufLowPower="No" inTerm="RTT_NONE" outTerm="NONE" numHR="1" ibufDisable="0.000000" dcitermDisable="0.000000" vccInt="0.000004" vccAux="0.000000" vcco="0.000000" vccoCurrent="0.000000" extTerm="NONE">
+						</IO>
+					</GROUPSUMMARY>
+				</MODULE>
+			</BLOCKTYPE>
+			<BLOCKTYPE name="IOBANK">
+				<IOBANK numInternalVref="0" numDelayControl="0" numLVDSBanks="0">
+				</IOBANK>
+			</BLOCKTYPE>
+		</BYTYPE>
+	</BLOCKDETAILS>
+</POWERDATA>
+
